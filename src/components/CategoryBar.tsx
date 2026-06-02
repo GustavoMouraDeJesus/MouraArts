@@ -2,42 +2,40 @@ import { FaBars } from "react-icons/fa"
 
 const CategoryBar = () => {
   return (
-    <div className="w-full bg-zinc-950 border-t border-zinc-800">
+    <div className="w-full bg-zinc-950 border-t border-zinc-800 h-20 flex items-center">
 
-      <div className="relative h-14 flex items-center px-10 text-white text-lg font-medium">
+      <div className="relative w-full h-full flex items-center text-white text-lg font-medium">
 
-        {/* Esquerda */}
-        <button className="absolute left-10 flex items-center gap-3 hover:text-yellow-400 transition ml-14">
-          <FaBars />
-          Todos os serviços
-        </button>
+  {/* Esquerda */}
+  <button className="absolute left-20 flex items-center gap-3 hover:text-yellow-400 transition whitespace-nowrap cursor-pointer">
+    <FaBars />
+    TODOS OS SERVIÇOS
+  </button>
 
-        {/* Centro */}
-        <div className="mx-auto flex items-center gap-12">
+  {/* Centro */}
+  <div className="flex w-full justify-center gap-12 whitespace-nowrap">
+    <button className="hover:text-yellow-400 transition cursor-pointer">
+      CAMISETAS
+    </button>
 
-          <button className="hover:text-yellow-400 transition">
-            Camisetas
-          </button>
+    <button className="hover:text-yellow-400 transition cursor-pointer">
+      ARTES 3D
+    </button>
 
-          <button className="hover:text-yellow-400 transition">
-            Artes 3D
-          </button>
+    <button className="hover:text-yellow-400 transition cursor-pointer">
+      ARTE 2D
+    </button>
 
-          <button className="hover:text-yellow-400 transition">
-            Arte 2D
-          </button>
+    <button className="hover:text-yellow-400 transition cursor-pointer">
+      LONA PARA AGRUPAMENTO
+    </button>
 
-          <button className="hover:text-yellow-400 transition">
-            Lona para agrupamento
-          </button>
+    <button className="hover:text-yellow-400 transition cursor-pointer">
+      FAIXADAS PARA COMÉRCIOS
+    </button>
+  </div>
 
-          <button className="hover:text-yellow-400 transition">
-            Faixada para comércios
-          </button>
-
-        </div>
-
-      </div>
+</div>
 
     </div>
   )
